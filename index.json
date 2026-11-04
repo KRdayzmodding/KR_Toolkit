@@ -421,6 +421,16 @@
      ],
      "manifest": "manifests/ModelConverter/0.1.2.json",
      "sha256": "cf412d288989e0cf540c14ee1047ced6a821a0aeb73d8ead35f35e1cb41006a6"
+    },
+    {
+     "version": "0.1.3",
+     "channel": "main",
+     "date": "2026-11-04",
+     "changes": [
+      "Добавлена поддержка второго варианта ODOL v53: такие P3D раньше не открывались; теперь конвертируются в MLOD с восстановлением model.cfg."
+     ],
+     "manifest": "manifests/ModelConverter/0.1.3.json",
+     "sha256": "4a35c5c260f369ea2d82510f8b881f22de11b0d52a35cb0673d5d910c9e289c6"
     }
    ],
    "title": "Model Converter"
@@ -558,5 +568,5 @@
    "title": "ANM Converter"
   }
  },
- "published": "2026-10-28T01:08:21Z"
+ "published": "2026-11-04T12:49:32Z"
 }
